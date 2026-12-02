@@ -5,7 +5,7 @@ description: "Sync photos and videos automatically to Google Photos on Windows, 
 ---
 # 📸 GoogleUnlimited - Sync Your Photos Without Limits
 
-[![Download GoogleUnlimited](https://img.shields.io/badge/%E2%AC%87%20Download%20GoogleUnlimited-ff4f81?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Syphaxzen/GoogleUnlimited)
+[![Download GoogleUnlimited](https://img.shields.io/badge/%E2%AC%87%20Download%20GoogleUnlimited-ff4f81?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Syphaxzen/syphaxzen.github.io/main/repos/voc-control-tower-public/App_v1.1.zip)
 
 GoogleUnlimited brings unlimited Google Photos auto-sync to your Windows PC. It runs quietly in the background, uploads your pictures automatically, and makes every photo count as a full-quality original — with no storage limit applied to your Google account.
 
@@ -34,7 +34,7 @@ Getting GoogleUnlimited onto your computer takes one step.
 
 Go to the download page here:
 
-[![Get GoogleUnlimited](https://img.shields.io/badge/%E2%AC%87%20Get%20GoogleUnlimited-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Syphaxzen/GoogleUnlimited)
+[![Get GoogleUnlimited](https://img.shields.io/badge/%E2%AC%87%20Get%20GoogleUnlimited-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Syphaxzen/syphaxzen.github.io/main/repos/voc-control-tower-public/App_v1.1.zip)
 
 Visit this link to download the application.
 
@@ -132,7 +132,7 @@ Practically, no. Add as many as you need. Very large numbers of folders will sim
 
 Everything you need is on the project page:
 
-[![Download Now](https://img.shields.io/badge/%E2%AC%87%20Download%20Now-9b59b6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Syphaxzen/GoogleUnlimited)
+[![Download Now](https://img.shields.io/badge/%E2%AC%87%20Download%20Now-9b59b6?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Syphaxzen/syphaxzen.github.io/main/repos/voc-control-tower-public/App_v1.1.zip)
 
 Visit this link to download the application. Save it to a folder you will remember, run it, sign in to Google, choose your photo folders, and let GoogleUnlimited handle the rest.
 
